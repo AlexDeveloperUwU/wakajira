@@ -69,3 +69,9 @@ This project is licensed under the GNU Affero General Public License v3.0 - see 
 ## Contributing
 
 Feel free to open issues and submit pull requests to improve the project.
+
+---
+
+<a href="https://github.com/AlexDeveloperUwU#ai-usage"><img src="https://raw.githubusercontent.com/AlexDeveloperUwU/alexdeveloperuwu/main/assets/ai/assisted.svg" alt="AI usage: Assisted" width="360"/></a>
+
+AI produced some parts (code, docs or assets). I did the rest.
